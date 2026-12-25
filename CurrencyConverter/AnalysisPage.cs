@@ -90,7 +90,6 @@ namespace CurrencyConverter
                 return;
             }
 
-            // الأرشيف مرتب زمنياً، ونأخذ الأيام المتوفرة فقط
             var points = new List<Tuple<DateTime, decimal>>();
             foreach (RateSheet sheet in archive.Sheets)
             {

@@ -25,13 +25,12 @@ namespace CurrencyConverter
             RightToLeftLayout = true;
 
             content.Dock = DockStyle.Fill;
-            sidebar.Dock = DockStyle.Left; // بتظهر على اليمين بسبب RightToLeftLayout
+            sidebar.Dock = DockStyle.Left;
             sidebar.Width = 200;
             sidebar.BackColor = Color.FromArgb(23, 59, 94);
             Controls.Add(content);
             Controls.Add(sidebar);
 
-            // الإضافة بالعكس لأن Dock.Top بيرتب من تحت لفوق
             AddMenuButton("تسجيل الخروج", (s, e) => { LogoutRequested = true; Close(); });
             AddMenuButton("التحليل التاريخي", (s, e) => Open(new AnalysisPage(archive)));
             AddMenuButton("المفضلة", (s, e) => Open(new FavoritesPage(favorites,

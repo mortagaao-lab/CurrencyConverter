@@ -7,7 +7,6 @@ using System.Web.Script.Serialization;
 
 namespace CurrencyConverter
 {
-    // أسعار يوم واحد
     public class RateSheet
     {
         private readonly Dictionary<string, decimal> rates;
@@ -65,7 +64,6 @@ namespace CurrencyConverter
         }
     }
 
-    // أرشيف مرتب حسب التاريخ
     public class RateArchive
     {
         private readonly SortedList<DateTime, RateSheet> sheets =

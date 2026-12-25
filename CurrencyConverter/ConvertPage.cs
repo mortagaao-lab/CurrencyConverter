@@ -115,7 +115,6 @@ namespace CurrencyConverter
                 service.Convert(1m, fromRate, toRate).ToString("F6", CultureInfo.InvariantCulture) +
                 " " + to;
 
-            // AllowDecimalPoint يمنع الإشارة السالبة والحروف
             if (!decimal.TryParse(txtAmount.Text.Trim(), NumberStyles.AllowDecimalPoint,
                     CultureInfo.InvariantCulture, out amount))
             {

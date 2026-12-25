@@ -5,14 +5,12 @@ namespace CurrencyConverter
 {
     public class ConversionService
     {
-        // الناتج = المبلغ × (سعر الهدف ÷ سعر المصدر)
         public decimal Convert(decimal amount, decimal fromRate, decimal toRate)
         {
             return amount * toRate / fromRate;
         }
     }
 
-    // المفضلة في الذاكرة فقط
     public class FavoritesStore
     {
         private readonly List<Tuple<string, string>> pairs = new List<Tuple<string, string>>();

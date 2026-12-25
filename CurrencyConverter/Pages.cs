@@ -3,7 +3,6 @@ using System.Windows.Forms;
 
 namespace CurrencyConverter
 {
-    // الصنف الأب لكل الصفحات
     public abstract class BasePage : Form
     {
         protected BasePage()
@@ -48,7 +47,6 @@ namespace CurrencyConverter
         }
     }
 
-    // صفحة مؤقتة لحد ما نعمل الصفحات الحقيقية
     public class PlaceholderPage : BasePage
     {
         private readonly string title;
