@@ -42,7 +42,7 @@ namespace CurrencyConverter
             grid.Columns.Add("to", "إلى عملة");
             grid.CellDoubleClick += (s, e) =>
             {
-                if (e.RowIndex >= 0) UseSelected(); // تجاهل رؤوس الأعمدة
+                if (e.RowIndex >= 0) UseSelected();
             };
 
             Controls.Add(use);
